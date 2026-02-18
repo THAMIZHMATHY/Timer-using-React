@@ -1,0 +1,89 @@
+/* Full page center with gradient */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Glass card */
+.timer-container {
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 50px 60px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Title */
+.timer-container h2 {
+  color: #ffffffcc;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+/* Timer number */
+.time {
+  font-size: 80px;
+  margin: 20px 0;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Button group */
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Start */
+.start {
+  background: linear-gradient(135deg, #00f260, #0575e6);
+  color: white;
+}
+
+.start:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 242, 96, 0.4);
+}
+
+/* Stop */
+.stop {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+}
+
+.stop:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 75, 43, 0.4);
+}
+
+/* Reset */
+.reset {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+  color: white;
+}
+
+.reset:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 210, 0, 0.4);
+}

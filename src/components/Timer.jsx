@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import "./Timer.css";
 
 const Timer = () => {
   const [seconds, setSeconds] = useState(() => {
@@ -27,40 +28,21 @@ const Timer = () => {
   }, [seconds]);
 
   return (
-    <div
-      style={{
-        padding: "30px",
-        textAlign: "center",
-        background: "black",
-        margin: "250px auto",
-        fontFamily: "-apple-system",
-        width: "400px",
-        color: "aqua",
-      }}
-    >
+    <div className="timer-container">
       <h2>Timer</h2>
-      <h1>{seconds}</h1>
-      <div>
-        <button
-          onClick={() => {
-            setRunning(true);
-          }}
-        >
-          ▶️START
+      <h1 className="time">{seconds}</h1>
+
+      <div className="buttons">
+        <button className="start" onClick={() => setRunning(true)}>
+          ▶ START
         </button>
-        <button
-          onClick={() => {
-            setRunning(false);
-          }}
-        >
-          ⏹️STOP
+
+        <button className="stop" onClick={() => setRunning(false)}>
+          ⏹ STOP
         </button>
-        <button
-          onClick={() => {
-            setSeconds(0);
-          }}
-        >
-          🔄RESET
+
+        <button className="reset" onClick={() => setSeconds(0)}>
+          🔄 RESET
         </button>
       </div>
     </div>
